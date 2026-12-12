@@ -1,0 +1,232 @@
+{
+  "timestamp": "20261212_112432",
+  "mean_roc_auc": 0.9755906886855747,
+  "mean_pr_auc": 0.64775671384825,
+  "std_pr_auc": 0.026229297882307802,
+  "threshold_optimization": {
+    "optimal_threshold": 0.9066727341923548,
+    "best_f1": 0.6183815458231784,
+    "precision_at_threshold": 0.5517897438166453,
+    "recall_at_threshold": 0.7032650989680257
+  },
+  "fold_evaluations": [
+    {
+      "fold": 1,
+      "train_size": 74791,
+      "val_size": 74789,
+      "roc_auc": 0.9830079677654805,
+      "pr_auc": 0.6436913526027586
+    },
+    {
+      "fold": 2,
+      "train_size": 149580,
+      "val_size": 74789,
+      "roc_auc": 0.983284218599788,
+      "pr_auc": 0.6549020998048856
+    },
+    {
+      "fold": 3,
+      "train_size": 224369,
+      "val_size": 74789,
+      "roc_auc": 0.9839947975402803,
+      "pr_auc": 0.6756399017882256
+    },
+    {
+      "fold": 4,
+      "train_size": 299158,
+      "val_size": 74789,
+      "roc_auc": 0.9841171456269981,
+      "pr_auc": 0.67521672730984
+    },
+    {
+      "fold": 5,
+      "train_size": 373947,
+      "val_size": 74789,
+      "roc_auc": 0.9827352585144146,
+      "pr_auc": 0.6388196108741665
+    },
+    {
+      "fold": 6,
+      "train_size": 448736,
+      "val_size": 74789,
+      "roc_auc": 0.9364047440664868,
+      "pr_auc": 0.5982705907096234
+    }
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9876517425310877,
+      "recall": 0.976496574253888,
+      "f1-score": 0.9820424811056381,
+      "support": 431001.0
+    },
+    "1": {
+      "precision": 0.5517897438166453,
+      "recall": 0.7032650989680257,
+      "f1-score": 0.6183864729508604,
+      "support": 17733.0
+    },
+    "accuracy": 0.9656990555652124,
+    "macro avg": {
+      "precision": 0.7697207431738664,
+      "recall": 0.8398808366109569,
+      "f1-score": 0.8002144770282492,
+      "support": 448734.0
+    },
+    "weighted avg": {
+      "precision": 0.9704274162638488,
+      "recall": 0.9656990555652124,
+      "f1-score": 0.9676715798754912,
+      "support": 448734.0
+    }
+  },
+  "gains_summary": {
+    "diff_pct_mean": 20.80181818181818,
+    "diff_pct_min": 9.42,
+    "diff_pct_max": 26.9,
+    "avoided_fraud_mean": 17011.13181818182,
+    "avoided_fraud_min": 4404.75,
+    "avoided_fraud_max": 21459.89,
+    "avoided_fraud_total": 187122.45
+  },
+  "monthly_comparison": [
+    {
+      "Month": "2025-02",
+      "Total Transactions": 9834,
+      "Real Frauds": 391,
+      "Stacked (Abs)": 261,
+      "Stacked (%)": 66.75,
+      "Internal Score (Abs)": 176,
+      "Internal Score (%)": 45.01,
+      "Diff Abs": 85,
+      "Diff Pct (%)": 21.74,
+      "Avoided Fraud ($)": 4404.75
+    },
+    {
+      "Month": "2025-03",
+      "Total Transactions": 44473,
+      "Real Frauds": 1691,
+      "Stacked (Abs)": 1071,
+      "Stacked (%)": 63.34,
+      "Internal Score (Abs)": 860,
+      "Internal Score (%)": 50.86,
+      "Diff Abs": 211,
+      "Diff Pct (%)": 12.48,
+      "Avoided Fraud ($)": 15479.92
+    },
+    {
+      "Month": "2025-04",
+      "Total Transactions": 43028,
+      "Real Frauds": 1644,
+      "Stacked (Abs)": 1076,
+      "Stacked (%)": 65.45,
+      "Internal Score (Abs)": 791,
+      "Internal Score (%)": 48.11,
+      "Diff Abs": 285,
+      "Diff Pct (%)": 17.34,
+      "Avoided Fraud ($)": 16817.02
+    },
+    {
+      "Month": "2025-05",
+      "Total Transactions": 44464,
+      "Real Frauds": 1643,
+      "Stacked (Abs)": 1140,
+      "Stacked (%)": 69.39,
+      "Internal Score (Abs)": 830,
+      "Internal Score (%)": 50.52,
+      "Diff Abs": 310,
+      "Diff Pct (%)": 18.87,
+      "Avoided Fraud ($)": 16806.55
+    },
+    {
+      "Month": "2025-06",
+      "Total Transactions": 43022,
+      "Real Frauds": 1643,
+      "Stacked (Abs)": 1216,
+      "Stacked (%)": 74.01,
+      "Internal Score (Abs)": 774,
+      "Internal Score (%)": 47.11,
+      "Diff Abs": 442,
+      "Diff Pct (%)": 26.9,
+      "Avoided Fraud ($)": 19431.84
+    },
+    {
+      "Month": "2025-07",
+      "Total Transactions": 44464,
+      "Real Frauds": 1773,
+      "Stacked (Abs)": 1330,
+      "Stacked (%)": 75.01,
+      "Internal Score (Abs)": 874,
+      "Internal Score (%)": 49.29,
+      "Diff Abs": 456,
+      "Diff Pct (%)": 25.72,
+      "Avoided Fraud ($)": 21188.28
+    },
+    {
+      "Month": "2025-08",
+      "Total Transactions": 44448,
+      "Real Frauds": 1651,
+      "Stacked (Abs)": 1262,
+      "Stacked (%)": 76.44,
+      "Internal Score (Abs)": 833,
+      "Internal Score (%)": 50.45,
+      "Diff Abs": 429,
+      "Diff Pct (%)": 25.98,
+      "Avoided Fraud ($)": 18972.83
+    },
+    {
+      "Month": "2025-09",
+      "Total Transactions": 43042,
+      "Real Frauds": 1613,
+      "Stacked (Abs)": 1213,
+      "Stacked (%)": 75.2,
+      "Internal Score (Abs)": 830,
+      "Internal Score (%)": 51.46,
+      "Diff Abs": 383,
+      "Diff Pct (%)": 23.74,
+      "Avoided Fraud ($)": 16977.16
+    },
+    {
+      "Month": "2025-10",
+      "Total Transactions": 44468,
+      "Real Frauds": 1693,
+      "Stacked (Abs)": 1267,
+      "Stacked (%)": 74.84,
+      "Internal Score (Abs)": 858,
+      "Internal Score (%)": 50.68,
+      "Diff Abs": 409,
+      "Diff Pct (%)": 24.16,
+      "Avoided Fraud ($)": 19139.55
+    },
+    {
+      "Month": "2025-11",
+      "Total Transactions": 43040,
+      "Real Frauds": 1580,
+      "Stacked (Abs)": 1195,
+      "Stacked (%)": 75.63,
+      "Internal Score (Abs)": 840,
+      "Internal Score (%)": 53.16,
+      "Diff Abs": 355,
+      "Diff Pct (%)": 22.47,
+      "Avoided Fraud ($)": 16444.66
+    },
+    {
+      "Month": "2025-12",
+      "Total Transactions": 44451,
+      "Real Frauds": 2411,
+      "Stacked (Abs)": 1440,
+      "Stacked (%)": 59.73,
+      "Internal Score (Abs)": 1213,
+      "Internal Score (%)": 50.31,
+      "Diff Abs": 227,
+      "Diff Pct (%)": 9.42,
+      "Avoided Fraud ($)": 21459.89
+    }
+  ],
+  "model_path": "artefacts/models/fraud_model_20261212_112432.pkl",
+  "metadata": {
+    "train_csv": ".data/transacoes_historico_2025.csv",
+    "training_rows": 523525,
+    "config_path": "config.yaml"
+  }
+}
