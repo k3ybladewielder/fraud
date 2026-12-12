@@ -1,0 +1,67 @@
+# Central configuration for the Fraud Detection Pipeline (relative paths only)
+
+paths:
+  train_csv: ".data/transacoes_historico_2025.csv"
+  test_csv: ".data/transacoes_jan2026.csv"
+  predictions_csv: ".data/transacoes_jan2026_com_predicoes.csv"
+  models_dir: "artefacts/models"
+  outputs_dir: "artefacts/outputs"
+  plots_dir: "plots"
+
+features:
+  numeric:
+    - "valor_transacao"
+    - "temperatura_celsius"
+    - "hour_sin"
+    - "hour_cos"
+    - "delta_t_min"
+    - "amount_ratio"
+    - "tx_sequence_index"
+  binary:
+    - "is_new_device"
+    - "is_hour_23"
+    - "is_lunch_time"
+    - "is_new_night_device"
+  categorical:
+    - "tipo_estabelecimento"
+    - "turno"
+    - "valor_categoria"
+    - "cidade_regiao"
+    - "device_type"
+  hours_in_day: 24.0
+  peak_fraud_hour: 23
+  lunch_start_hour: 12
+  lunch_end_hour: 14
+  night_shift_label: "noite"
+  default_delta_t_min: 999999.0
+  default_amount_ratio: 1.0
+  epsilon: 1.0e-5
+
+eda:
+  censorship_window_days: 45
+  stl_weekly_period: 7
+  acf_default_lags: 48
+  micro_tx_max_amount: 31.0
+  macro_tx_min_amount: 300.0
+  impossible_travel_max_minutes: 60.0
+
+model:
+  random_state: 42
+  n_splits: 6
+  chronological_cv: true
+  isolation_forest:
+    n_estimators_cv: 200
+    n_estimators_final: 200
+    contamination: 0.04
+  catboost:
+    iterations: 300
+    learning_rate: 0.05
+    depth: 6
+    loss_function: "Logloss"
+    auto_class_weights: "Balanced"
+    verbose: 100
+
+decision:
+  internal_score_threshold: 0.5
+  review_prob_low: 0.50
+  review_prob_high: 0.75

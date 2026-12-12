@@ -1,3 +1,15 @@
+# Internal docs
+.*/
+.*/.*/
+.*/*/.*
+*/.*
+*/*/.*
+
+# GitHub configuration & templates
+!.github/
+!.github/**
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +233,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+catboost_info/
